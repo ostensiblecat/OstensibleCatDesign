@@ -2794,22 +2794,22 @@ window.FATED_GOALS = [
  {
   "n": 4,
   "name": "The Held Tide",
-  "premise": "The lowlands drown slowly in still water. Behind a thousand dykes the marshes stagnate, the fever rises off them every summer, and the land rots in its own wet. The Black Tide that should scour it clean and lay down new earth is held back by the Dykemasters, who have bound the god of the sea beneath their greatest dam and sell its stillness. The characters must break the dams and let the flood come, and see the lowland people safe to high ground before it does.",
-  "adversary": "Dyke-wardens, toll-reeves and the folk who live off the water-tax (Might 0). Lieutenants: Dykemaster magistrates, bound water elementals, sea hags and drowned soldiers (up to Tier I). Champions: the Dyke-Marshal, a bound lindwyrm and the Salt-Witch (up to Tier II). The Chained God (Tier III).",
+  "premise": "The lowlands drown slowly in still water. Behind a thousand sea walls the marshes stagnate, the fever rises off them every summer, and the land rots in its own wet. The Black Tide that should scour it clean and lay down new earth is held back by the Floodwardens, who have bound the god of the sea beneath their greatest dam and sell its stillness. The characters must break the dams and let the flood come, and see the lowland people safe to high ground before it does.",
+  "adversary": "Sluice-wardens, toll-reeves and the folk who live off the water-tax (Might 0). Lieutenants: Floodwarden magistrates, bound water elementals, sea hags and drowned soldiers (up to Tier I). Champions: the Sea-Marshal, a bound lindwyrm and the Salt-Witch (up to Tier II). The Chained God (Tier III).",
   "signature": [
-   "A dyke-warden collecting the water-tax with a hooked pole.",
+   "A sluice-warden collecting the water-tax with a hooked pole.",
    "A fevered family on a raft, adrift.",
    "A sluice-gate groaning under the weight of the water behind it.",
    "A mudborn emissary, eel-faced, who speaks for the drowned.",
    "A child who says the sea is singing to her.",
-   "A Dykemaster's knight in a green-black surcoat of locks and chains."
+   "A Floodwarden's knight in a green-black surcoat of locks and chains."
   ],
   "doomEffect": "The stillness gets into your lungs: you are Sickened for 1 Watch.",
   "lie": "Breaking a dam is murder: “the flood is the enemy”, and the sea itself is blamed for the fever.",
   "taint": "the smell of stagnant marsh far from any marsh, and water rising in cellars that were dry",
   "heldBy": "Stagnant marsh behind the dams that hold back the cleansing flood",
   "must": "Break the dams and let the Black Tide scour the land",
-  "adversaryName": "The Dykemasters and the Chained God beneath",
+  "adversaryName": "The Floodwardens and the Chained God beneath",
   "tiers": {
    "Minor": [
     {
@@ -2817,7 +2817,7 @@ window.FATED_GOALS = [
      "name": "The Weir at Fennick",
      "where": "A mill hamlet.",
      "trouble": "the mill-pond has turned green and still, and the marsh-fever has taken a third of the hamlet.",
-     "cause": "a Dykemaster agent paid the miller to raise the weir and hold the stream.",
+     "cause": "a Floodwarden agent paid the miller to raise the weir and hold the stream.",
      "tasks": [
       {
        "attr": "Anima",
@@ -2841,7 +2841,7 @@ window.FATED_GOALS = [
       }
      ],
      "causeFragForm": "Relic",
-     "causeFrag": "a Dykemaster's water-licence, sealed in green wax",
+     "causeFrag": "a Floodwarden's water-licence, sealed in green wax",
      "omen": "the fever takes the hamlet's priest",
      "success": "the stream runs again and the fever burns out by autumn"
     },
@@ -2850,7 +2850,7 @@ window.FATED_GOALS = [
      "name": "The Leech-Doctor of Muddle",
      "where": "A fen hamlet.",
      "trouble": "a travelling leech-doctor cures the fever, but his patients fall sick again within a month.",
-     "cause": "he is a Dykemaster agent whose leeches carry the fever from house to house.",
+     "cause": "he is a Floodwarden agent whose leeches carry the fever from house to house.",
      "tasks": [
       {
        "attr": "Anima",
@@ -2883,7 +2883,7 @@ window.FATED_GOALS = [
      "name": "The Eel-Weir Toll",
      "where": "A river crossing.",
      "trouble": "eel weirs choke the stream, and the crossing floods into stinking pools.",
-     "cause": "the toll-lord built them to raise the dyke-tax.",
+     "cause": "the toll-lord built them to raise the sluice-tax.",
      "tasks": [
       {
        "attr": "Corpus",
@@ -2907,7 +2907,7 @@ window.FATED_GOALS = [
       }
      ],
      "causeFragForm": "Relic",
-     "causeFrag": "the toll-lord's ledger, with a column paid to the Dykemasters",
+     "causeFrag": "the toll-lord's ledger, with a column paid to the Floodwardens",
      "omen": "the crossing floods and a family's cart is lost",
      "success": "the weirs come down, the crossing drains, and the eel-catchers find new work"
     },
@@ -2916,7 +2916,7 @@ window.FATED_GOALS = [
      "name": "The Marsh-Light Shrine",
      "where": "A fen shrine.",
      "trouble": "marsh-lights burn over the shrine and travellers vanish following them.",
-     "cause": "the shrine's saint is pinned under a dyke-stone, and her bones rot in still water.",
+     "cause": "the shrine's saint is pinned under a weir-stone, and her bones rot in still water.",
      "tasks": [
       {
        "attr": "Spiritus",
@@ -2931,12 +2931,12 @@ window.FATED_GOALS = [
       {
        "attr": "Corpus",
        "site": "",
-       "text": "lift the dyke-stone and carry her bones to running water",
+       "text": "lift the weir-stone and carry her bones to running water",
        "encounters": [
         "Hazard: the bog"
        ],
        "fragForm": "Mark",
-       "frag": "the dyke-stone bears the lock-and-chain seal"
+       "frag": "the weir-stone bears the lock-and-chain seal"
       }
      ],
      "causeFragForm": "Witness",
@@ -2949,7 +2949,7 @@ window.FATED_GOALS = [
      "name": "The Still Children",
      "where": "A fen village.",
      "trouble": "children wander to the still pools at dusk and are found drowned.",
-     "cause": "a nixie bound in the pools by a Dykemaster charm.",
+     "cause": "a nixie bound in the pools by a Floodwarden charm.",
      "tasks": [
       {
        "attr": "Corpus",
@@ -2982,14 +2982,14 @@ window.FATED_GOALS = [
      "name": "The Salt Fields of Holm",
      "where": "A coastal holdfast.",
      "trouble": "the holdfast's fields are turning to salt.",
-     "cause": "the sea-sluice is locked, trapping seawater behind the dyke.",
+     "cause": "the sea-sluice is locked, trapping seawater behind the sea wall.",
      "tasks": [
       {
        "attr": "Anima",
        "site": "",
        "text": "convince the lord to open the sluice",
        "encounters": [
-        "the lord's Dykemaster adviser"
+        "the lord's Floodwarden adviser"
        ],
        "fragForm": "Rumour",
        "frag": "the fishermen say the sea-sluice has been locked for a year"
@@ -3015,9 +3015,9 @@ window.FATED_GOALS = [
     {
      "n": 1,
      "name": "Dammeren",
-     "where": "A polder town below the sea; sites: the town hall, the sea-dyke, the pumphouse.",
-     "trouble": "the town floods a little more each year, and the magistrate taxes its people for dykes that are never built.",
-     "cause": "a Dykemaster magistrate with a water elemental bound in the pumphouse.",
+     "where": "A polder town below the sea; sites: the town hall, the sea wall, the pumphouse.",
+     "trouble": "the town floods a little more each year, and the magistrate taxes its people for sea walls that are never built.",
+     "cause": "a Floodwarden magistrate with a water elemental bound in the pumphouse.",
      "tasks": [
       {
        "attr": "Anima",
@@ -3032,14 +3032,14 @@ window.FATED_GOALS = [
       },
       {
        "attr": "Corpus",
-       "site": "the sea-dyke",
-       "text": "shore up the dyke so the town can be evacuated",
+       "site": "the sea wall",
+       "text": "shore up the sea wall so the town can be evacuated",
        "encounters": [
         "a breach",
         "the tide"
        ],
        "fragForm": "Mark",
-       "frag": "the dyke has been cut on purpose"
+       "frag": "the sea wall has been cut on purpose"
       },
       {
        "attr": "Spiritus",
@@ -3055,8 +3055,8 @@ window.FATED_GOALS = [
      ],
      "causeEncounter": "the bound water elemental (Tier I)",
      "causeFragForm": "Relic",
-     "causeFrag": "the magistrate's commission, signed by the Dyke-Marshal",
-     "omen": "the sea comes over the dyke at the spring tide",
+     "causeFrag": "the magistrate's commission, signed by the Sea-Marshal",
+     "omen": "the sea comes over the sea wall at the spring tide",
      "success": "Dammeren moves to higher ground, and the polder goes back to the sea"
     },
     {
@@ -3102,7 +3102,7 @@ window.FATED_GOALS = [
      ],
      "causeEncounter": "the drowned wight guildmaster (Tier I)",
      "causeFragForm": "Relic",
-     "causeFrag": "the guild charter, signed by the Dykemasters",
+     "causeFrag": "the guild charter, signed by the Floodwardens",
      "omen": "a whole canal quarter falls sick in a night",
      "success": "the canals flow, and the plague recedes"
     },
@@ -3111,7 +3111,7 @@ window.FATED_GOALS = [
      "name": "The Reclaimed Marsh",
      "where": "A drained district; sites: the labour camps, the drainage cuts, the reeve's house.",
      "trouble": "the marsh is being drained by forced labour, and the drained land sinks and rots.",
-     "cause": "a Dykemaster engineer with a bound earth elemental.",
+     "cause": "a Floodwarden engineer with a bound earth elemental.",
      "tasks": [
       {
        "attr": "Corpus",
@@ -3147,7 +3147,7 @@ window.FATED_GOALS = [
        "frag": "the binding stone"
       }
      ],
-     "causeEncounter": "the Dykemaster engineer (Tier I)",
+     "causeEncounter": "the Floodwarden engineer (Tier I)",
      "causeFragForm": "Vision",
      "causeFrag": "the drained land, rotting, and a dam beyond it",
      "omen": "a camp collapses into a sinkhole",
@@ -3158,7 +3158,7 @@ window.FATED_GOALS = [
      "name": "The Fever Coast",
      "where": "A coastal district behind a sea-wall; sites: the fishing villages, the sea-wall, the hag's cove.",
      "trouble": "fever rises every summer behind the sea-wall, worse every year.",
-     "cause": "a sea hag who struck a bargain with the Dykemasters to keep the sea out.",
+     "cause": "a sea hag who struck a bargain with the Floodwardens to keep the sea out.",
      "tasks": [
       {
        "attr": "Anima",
@@ -3176,7 +3176,7 @@ window.FATED_GOALS = [
        "site": "the sea-wall",
        "text": "breach the wall",
        "encounters": [
-        "Dykemaster guards",
+        "Floodwarden guards",
         "the wall's wards"
        ],
        "fragForm": "Mark",
@@ -3224,7 +3224,7 @@ window.FATED_GOALS = [
        "text": "rally the town to march on the gate",
        "encounters": [
         "frightened townsfolk",
-        "a Dykemaster spy"
+        "a Floodwarden spy"
        ],
        "fragForm": "Rumour",
        "frag": "the gate-captain's soldiers do not eat"
@@ -3243,7 +3243,7 @@ window.FATED_GOALS = [
      ],
      "causeEncounter": "the gate-captain (Tier I)",
      "causeFragForm": "Relic",
-     "causeFrag": "the captain's orders, from the Dyke-Marshal",
+     "causeFrag": "the captain's orders, from the Sea-Marshal",
      "omen": "the upstream town's church goes under",
      "success": "the gate opens, and the river finds its old course"
     },
@@ -3251,7 +3251,7 @@ window.FATED_GOALS = [
      "n": 6,
      "name": "The Peat-Cutters' Revolt",
      "where": "A peat-fen district; sites: the cutters' camps, the overseer's house, the dam.",
-     "trouble": "the peat-cutters are forced to dig the peat that seals the Dykemasters' dams.",
+     "trouble": "the peat-cutters are forced to dig the peat that seals the Floodwardens' dams.",
      "cause": "an overseer-witch who binds their will.",
      "tasks": [
       {
@@ -3298,22 +3298,22 @@ window.FATED_GOALS = [
    "Major": [
     {
      "n": 1,
-     "name": "The Great Dyke",
-     "where": "A region along the great sea dyke; sites: the dyke towns, the sluices, the barracks, the marshal's tower.",
-     "trouble": "the great dyke holds back a sea higher than the land, and the land behind it is a fever-marsh.",
-     "cause": "the Dyke-Marshal, who commands the Dykemasters' army.",
+     "name": "The Great Sea Wall",
+     "where": "A region along the great sea wall; sites: the wall towns, the sluices, the barracks, the marshal's tower.",
+     "trouble": "the great sea wall holds back a sea higher than the land, and the land behind it is a fever-marsh.",
+     "cause": "the Sea-Marshal, who commands the Floodwardens' army.",
      "tasks": [
       {
        "attr": "Anima",
-       "site": "the dyke towns",
+       "site": "the wall towns",
        "text": "prepare the towns to evacuate",
        "encounters": [
         "towns that will not leave",
-        "a Dykemaster spy",
+        "a Floodwarden spy",
         "a riot"
        ],
        "fragForm": "Witness",
-       "frag": "a dyke-warden who wants out"
+       "frag": "a sluice-warden who wants out"
       },
       {
        "attr": "Corpus",
@@ -3332,7 +3332,7 @@ window.FATED_GOALS = [
        "site": "the barracks",
        "text": "break the marshal's army",
        "encounters": [
-        "Dykemaster knights",
+        "Floodwarden knights",
         "drowned soldiers",
         "a siege"
        ],
@@ -3352,12 +3352,12 @@ window.FATED_GOALS = [
        "frag": "the marshal's key"
       }
      ],
-     "causeEncounter": "the Dyke-Marshal (Tier II)",
+     "causeEncounter": "the Sea-Marshal (Tier II)",
      "causeFragForm": "Relic",
      "causeFrag": "the marshal's key, which opens the Last Sluice",
      "thread": true,
      "reckoningTask": 1,
-     "omen": "the sea comes over the great dyke for a single tide",
+     "omen": "the sea comes over the great sea wall for a single tide",
      "success": "the lowlands are evacuated, and the sea comes in"
     },
     {
@@ -3389,7 +3389,7 @@ window.FATED_GOALS = [
         "collapsing shelves"
        ],
        "fragForm": "Mark",
-       "frag": "the Dykemasters' seal on the archive doors"
+       "frag": "the Floodwardens' seal on the archive doors"
       },
       {
        "attr": "Spiritus",
@@ -3437,7 +3437,7 @@ window.FATED_GOALS = [
        "text": "win the towns' boats",
        "encounters": [
         "lake-lords",
-        "a Dykemaster agent",
+        "a Floodwarden agent",
         "a Witness"
        ],
        "fragForm": "Rumour",
@@ -3502,7 +3502,7 @@ window.FATED_GOALS = [
        "encounters": [
         "foremen",
         "a strike",
-        "a Dykemaster agent"
+        "a Floodwarden agent"
        ],
        "fragForm": "Witness",
        "frag": "an engine-worker who has heard the master speak"
@@ -3621,7 +3621,7 @@ window.FATED_GOALS = [
      "name": "The Drowned Temples",
      "where": "A region of sunken temples; sites: the tide-villages, the temple causeway, the drowned temple, the priestess's tower.",
      "trouble": "the old tide-priests are gone, and the tides have stopped.",
-     "cause": "the Last Tide-Priestess, turned by the Dykemasters to keep the god asleep.",
+     "cause": "the Last Tide-Priestess, turned by the Floodwardens to keep the god asleep.",
      "tasks": [
       {
        "attr": "Anima",
@@ -3629,7 +3629,7 @@ window.FATED_GOALS = [
        "text": "find the last believers",
        "encounters": [
         "the believers",
-        "a Dykemaster agent",
+        "a Floodwarden agent",
         "a Witness"
        ],
        "fragForm": "Witness",
@@ -3717,7 +3717,7 @@ window.FATED_GOALS = [
      "text": "wake the god with the tide-priests' rite"
     }
    ],
-   "adversary": "the Chained God, wakened and furious, and whatever Dykemaster still holds its chain (Tier III)",
+   "adversary": "the Chained God, wakened and furious, and whatever Floodwarden still holds its chain (Tier III)",
    "success": "the Last Sluice breaks. The Black Tide sweeps the lowlands clean, and when it falls back, it leaves new earth, black and rich, for the people on the hills to come down to"
   }
  },
