@@ -108,8 +108,9 @@
         <h3>Site</h3>
         <ul>
             <li><a href="index.html">Back to the Main Site</a></li>
-            <li><a href="BFLicense-1.html" target="_blank">Bleak Forest Engine Open Gaming License v1.0</a></li>
-            <li><a href="BFEngineLicense.pdf" target="_blank">Download BF Openish Gaming License v1.0 PDF</a></li>
+            <li><a href="BFLicense-2.html">Licence v2.0: Open Rules</a></li>
+            <li><a href="srd.html">System Reference Document</a></li>
+            <li><a href="Assets/Bleak-Forest-Engine-SRD-v1.0.docx">Download the SRD (Word)</a></li>
         </ul>
         <img class="sidebar-stamp" src="images/stamp1.png" alt="Signature Stamp">
         <div class="sidebar-copyright">
@@ -235,16 +236,18 @@ Standard action and one Reaction (see Action Economy).</li>
 </tbody>
 </table></div>
 <p>You can push yourself to take more actions than that, but each extra
-one builds up strain as Mishap dice. Each further action becomes harder,
-and any failure becomes more severe. This is called Diminishing
-Returns.</p>
+one builds up strain. Each further action becomes harder, and any
+failure becomes more severe. This is called Diminishing Returns. The
+strain goes into the pool that matches the extra action: <strong>Misfire
+dice</strong> if it is a Spiritus skill check or a working, and
+<strong>Mishap dice</strong> for anything else.</p>
 <div class="table-scroll"><table>
 
 <thead>
 <tr class="centered-column">
 <th>Extra action</th>
 <th>Penalty</th>
-<th>Mishap dice gained</th>
+<th>Mishap or Misfire dice gained</th>
 </tr>
 </thead>
 <tbody>
@@ -267,8 +270,8 @@ Returns.</p>
 </table></div>
 <div class="callout">Four actions per turn is the maximum from all sources combined.
 Additional attacks within one Standard action follow the Multiple
-Attacks steps instead of this table. For how Mishap dice are held,
-rolled and cleared, see Mishaps and Misfires.</div>
+Attacks steps instead of this table. For how Mishap and Misfire dice
+are held, rolled and cleared, see <a href="#mishaps-and-misfires">Mishaps and Misfires</a>.</div>
 <h3 id="interruptions">Interruptions</h3>
 <p>An <strong>interruption</strong> is anything that stops you partway through a Watch action: an encounter, a Special Event or Setback that needs dealing with, an Omen that begins a Challenge or Ordeal, a hazard, or being woken or called away. Resolve it first, then use the rules below to see what happens to the action.</p>
 <ul>
@@ -310,10 +313,24 @@ rolled and cleared, see Mishaps and Misfires.</div>
 <div class="callout"><strong>Example:</strong> Wren starts brewing a 2nd Order potion, which takes 2 Watches. The first Watch goes well. In the second, the Danger Die calls an encounter; a 1d4 roll of 3 puts it in the third hour. The fight takes three Ticks, more than one, so that Watch does not count. Before going back to the brew, Wren makes a Spiritus save against Difficult (16) and succeeds: the first Watch still counts, and one more Watch finishes the potion. Had she failed, the components would have been spoiled and she would have had to start again.</div>
 <img class="ornamental-divider1" src="images/ornamental-divider1.png" alt="Death's Head"> 
 <h3 id="mishaps-and-misfires">Mishaps and Misfires</h3>
-<p>Mishap dice build up when you push yourself or when an action goes
-wrong. You gain them from Diminishing Returns and from some Conditions
-and effects. They stay with you until cleared: a Recovery (1 Tick)
-clears 1 Mishap die, and a Short or Full Rest clears all of them.</p>
+<p>Strain builds up when you push yourself or when an action goes
+wrong. It is kept in two separate pools, and each pool feeds only its
+own table:</p>
+<ul>
+<li><strong>Mishap dice</strong> are the strain of body and mind. They
+come from extra Corpus and Anima actions under Diminishing Returns, and
+from any Condition or effect that gives a “Mishap die”. They are rolled
+only on the <a href="#skill-mishap">Skill Mishap</a> table.</li>
+<li><strong>Misfire dice</strong> are arcane strain. They come from
+extra Spiritus skill checks and workings under Diminishing Returns, and
+from any effect that gives a “Misfire die”. They are rolled only on the
+<a href="#magical-misfire">Magical Misfire</a> table.</li>
+</ul>
+<p>Dice never move between the pools, and a roll on one table never
+uses or clears the other pool. A rule that reduces “Mishap dice” (such
+as the Multiple Attacks Focus) reduces only Mishap dice. Both pools stay
+with you until cleared: a Recovery (1 Tick) clears 1 die from each pool,
+and a Short or Full Rest clears both pools entirely.</p>
 <p><strong>When to roll.</strong> Roll on a Mishap table when any of the
 following happens:</p>
 <ul>
@@ -329,14 +346,26 @@ instead.</li>
 <li><strong>Taking a second alchemical item before the first
 expires:</strong> roll on the Magical Misfire table.</li>
 </ul>
-<p><strong>How to roll.</strong> Roll 1d6, plus 1d6 for each Mishap die
-you hold. Sum the dice and read the result on the table. A natural 1 on
-the triggering check adds 1 more die. Never roll more than 3 dice. The
-more dice you roll, the more severe the likely result.</p>
+<p><strong>How to roll.</strong> Roll 1d6, plus 1d6 for each die you
+hold in that table’s pool: Mishap dice for a Skill Mishap, Misfire dice
+for a Magical Misfire. A natural 1 on the triggering check adds 1 more
+die. Never roll more than 3 dice. Sum the dice and read the result on the
+table. The more dice you roll, the more severe the likely result. Rolling
+does not clear the pool.</p>
+<div class="callout"><strong>Example:</strong> in one turn Wren swings
+her sword, then pushes for an extra action to cast a working. The working
+is her 2nd action, so she gains 1 Misfire die, not a Mishap die. It
+fails, and she rolls 2d6 on the Magical Misfire table: 1d6, plus her 1
+Misfire die. Later that Watch she rolls a natural 1 on a Wits check. That
+roll uses her Mishap pool, which is empty, so she rolls 1d6 for the
+natural 1 plus 1d6 more: 2d6 on the Skill Mishap table. Her Misfire die
+plays no part.</div>
 <h3 id="magical-misfire">Magical Misfire</h3>
 <p>Magic is a fickle thing, even for those trained in the arts. It has
 unforeseen consequences, and those exposed to it for long often bear its
-mark.</p>
+mark. Roll 1d6 plus your Misfire dice, as described under
+<a href="#mishaps-and-misfires">Mishaps and Misfires</a>. Mishap dice never
+add to this roll.</p>
 <div class="table-scroll"><table>
 
 <thead>
@@ -504,7 +533,7 @@ rather than a Knot.</td>
 Full Rest, make a Spiritus save <a href="Bleak-Forest-Core.html#bam-average">Average 13</a> or begin the next Watch with
 the Confounded condition; 4–6 fumble range expands permanently — a
 natural 1 or 2 on any Arcane skill check now counts as a fumble and adds
-one additional Mishap die.</td>
+one additional Misfire die.</td>
 </tr>
 <tr>
 <td>14–16</td>
@@ -568,8 +597,9 @@ inherits.</p>
 <h3 id="skill-mishap">Skill Mishap</h3>
 <p>Skills can backfire under pressure. Roll on the Skill Mishap table
 when you roll a natural 1 on a Corpus or Anima check, or fail a
-non-Spiritus skill check after your first action. Roll as described
-under Mishaps and Misfires.</p>
+non-Spiritus skill check after your first action. Roll 1d6 plus your
+Mishap dice, as described under <a href="#mishaps-and-misfires">Mishaps
+and Misfires</a>. Misfire dice never add to this roll.</p>
 <div class="table-scroll"><table>
 
 <thead>
@@ -1084,20 +1114,20 @@ regain some composure.</p>
 <ul>
 <li>Recover 1 Vitality per Tick (10 minutes) of undisturbed
 rest.</li>
-<li>Each Tick of Recovery clears 1 Mishap die.</li>
+<li>Each Tick of Recovery clears 1 Mishap die and 1 Misfire die.</li>
 </ul>
 <p><strong>Short Rest</strong> is one Watch (4 hours) of minimal,
 undisturbed activity.</p>
 <ul>
 <li>Recover all Vitality.</li>
-<li>Clear all Mishap dice.</li>
+<li>Clear all Mishap and Misfire dice.</li>
 <li>Clear 1 Fatigue marker.</li>
 </ul>
 <p><strong>Full Rest</strong> is two Watches (8 hours) of minimal,
 undisturbed activity.</p>
 <ul>
 <li>Recover all Vitality.</li>
-<li>Clear all Mishap dice.</li>
+<li>Clear all Mishap and Misfire dice.</li>
 <li>Clear all Fatigue markers.</li>
 <li>Heal 1 point of each damaged attribute. For example, a character
 who has lost both Corpus and Anima recovers 1 point of each.</li>
