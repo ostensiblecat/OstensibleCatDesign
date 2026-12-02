@@ -14,7 +14,7 @@
 (function () {
     'use strict';
 
-    const INDEX_VERSION = 'bf-search-v3';           // change this to force every browser to rebuild its index
+    const INDEX_VERSION = 'bf-search-v4';           // change this to force every browser to rebuild its index
     const MAX_RESULTS = 60;
     const SKIP_PAGES = /^(index\.html|.*\.pdf)$/i;   // the main site page and the licence PDF are not rules
     const SKIP_SELECTOR = 'nav, script, style, noscript, .reference-index, .back-to-index, button, select, input, textarea, svg';
