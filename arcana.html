@@ -464,7 +464,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-near">Near (25 m)</a></li>
 <li><em><strong>Cost:</strong></em> 2 <a href="paths-arcane.html#components">components</a>; or 2 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 1 <a href="paths-arcane.html#components">component</a>; or 4 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">A small vial of acid</a> [c] (Consumed upon casting)</li>
-<li><em><strong>Damage/Effect:</strong></em> Each round, items lose 1 <a href="Equipment.html#durability">durability</a>. Once Armour reaches zero durability, Vitality takes 2 damage per round for <a href="DistanceMovementTime.html#time-round">1d3 rounds</a>.</li>
+<li><em><strong>Damage/Effect:</strong></em> One target’s worn armour (or shield, if it has no armour) loses 1 <a href="Equipment.html#durability">Durability</a> each round for the duration. Once that item reaches 0 Durability, or if the target wears none, the target takes 2 Vitality damage each remaining round instead.</li>
 </ul>
 <h3 id="spell-alter-weather">Alter Weather</h3>
 <ul>
@@ -482,7 +482,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-near">Near (25 m)</a></li>
 <li><em><strong>Cost:</strong></em> 2 <a href="paths-arcane.html#components">components</a>; or 2 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 1 <a href="paths-arcane.html#components">component</a>; or 4 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Snake venom</a> [c] and <a href="paths-arcane.html#components">Tallow</a> [c] (Consumed upon casting)</li>
-<li><em><strong>Damage/Effect:</strong></em> The target makes an <a href="Bleak-Forest-Core.html#saves">Anima save</a> (d20 + <a href="attributes-might.html#anima-mind">Anima modifier</a> vs. <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>). On a failure, it is <a href="conditions-death.html#stunned-cond">Stunned</a> for the spell’s duration. On a success, it is <a href="conditions-death.html#condition-dizzied">Dizzied</a> for <a href="DistanceMovementTime.html#time-round">1 round</a>.</li>
+<li><em><strong>Damage/Effect:</strong></em> One target makes an <a href="Bleak-Forest-Core.html#saves">Anima save</a> vs. your casting roll. On a failure, it is <a href="conditions-death.html#stunned-cond">Stunned</a> for <a href="DistanceMovementTime.html#time-round">1 round</a>, then <a href="conditions-death.html#condition-dizzied">Dizzied</a> for the rest of the duration. On a success, it is Dizzied for <a href="DistanceMovementTime.html#time-round">1 round</a>. Creatures of <a href="attributes-might.html#might">Might</a> 5+ are only Dizzied, never Stunned. Mindless creatures are immune.</li>
 </ul>
 <h3 id="spell-blind">Blind</h3>
 <ul>
@@ -493,8 +493,7 @@ it.</strong></p>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Charcoal</a> [c] and <a href="paths-arcane.html#components">Bane Tree Sap</a> [u] (Consumed upon casting)</li>
 </ul>
 <ul>
-<li><em><strong>Damage/Effect:</strong></em> The target becomes <a href="conditions-death.html#blinded-cond">blinded</a> as per the condition as suffers Extreme Disadvantage when attempting any actions that would usually require vision.
-</li>
+<li><em><strong>Damage/Effect:</strong></em> One target makes a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> vs. your casting roll. On a failure, it is <a href="conditions-death.html#blinded-cond">Blinded</a> (Extreme Disadvantage on attacks and sight-based checks; attacks against it have Moderate Advantage). At the end of each round it may repeat the save, ending the effect on a success. Creatures of <a href="attributes-might.html#might">Might</a> 5+ make the saves with <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a>. Creatures that do not rely on sight are unaffected.</li>
 </ul>
 <h3 id="spell-camouflage">Camouflage</h3>
 <ul>
@@ -512,21 +511,21 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-near">Near (25 m)</a></li>
 <li><em><strong>Cost:</strong></em> 3 <a href="paths-arcane.html#components">components</a> (1 Uncommon); or 4 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 2 <a href="paths-arcane.html#components">components</a>; or 8 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Mandrake Root</a> [u] and <a href="paths-arcane.html#components">Fungal Spores</a> [c] (Consumed upon casting)</li>
-<li><em><strong>Damage/Effect:</strong></em> For the spell's duration, you gain <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Advantage</a> on social checks against one target. During this time, the target's effective disposition counts as two steps more favourable for Persuasion and Influence checks. When the spell ends, the target makes a <a href="Bleak-Forest-Core.html#saves">Spiritus save</a> (d20 + <a href="attributes-might.html#spiritus-spirit">Spiritus modifier</a> vs. <a href="Bleak-Forest-Core.html#bam-average">Difficult (16)</a>). On a success, their disposition returns to its original state and they become Wary of you. On a failure, their disposition permanently improves by one step from its original disposition, rather than remaining at the fully charmed level. Charm cannot move a creature's disposition beyond Friendly through this effect alone; reaching Devoted requires the Devoted Follower Focus in a separate, later interaction.</li>
+<li><em><strong>Damage/Effect:</strong></em> For the spell's duration, you gain <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Advantage</a> on social checks against one target. During this time, the target's effective disposition counts as two steps more favourable for Persuasion and Influence checks. When the spell ends, the target makes a <a href="Bleak-Forest-Core.html#saves">Spiritus save</a> (d20 + <a href="attributes-might.html#spiritus-spirit">Spiritus modifier</a> vs. <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>). On a success, their disposition returns to its original state and they become Wary of you. On a failure, their disposition permanently improves by one step from its original disposition, rather than remaining at the fully charmed level. Charm cannot move a creature's disposition beyond Friendly through this effect alone; reaching Devoted requires the Devoted Follower Focus in a separate, later interaction.</li>
 </ul>
 <h3 id="spell-corrosive-mist">Corrosive Mist</h3>
 <ul>
 <li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
-<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-tick">Ticks</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-round">rounds</a></li>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-far">Far (100 m)</a></li>
 <li><em><strong>Cost:</strong></em> 3 <a href="paths-arcane.html#components">components</a> (1 Uncommon); or 4 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 2 <a href="paths-arcane.html#components">components</a>; or 8 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Acid</a> [c] and <a href="paths-arcane.html#components">Bane tree sap</a> [u] (Consumed upon casting)</li>
-<li><em><strong>Damage/Effect:</strong></em> Creates a cloud measuring 20 meters in diameter. Any targets inside the cloud take 1 point of damage per round to any item’s <a href="Equipment.html#durability">durability</a>. One point of damage to Vitality per round once Armour has been reduced to zero durability while target is inside the cloud’s perimeter.</li>
+<li><em><strong>Damage/Effect:</strong></em> Creates a cloud 20 metres in diameter. Each round, every creature inside the cloud has its worn armour lose 1 <a href="Equipment.html#durability">Durability</a>; a creature whose armour is at 0 Durability, or who wears none, takes 1 Vitality damage instead. Leaving the cloud ends the effect for that creature.</li>
 </ul>
 <h3 id="spell-dispel">Dispel</h3>
 <ul>
 <li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a></li>
-<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-watch">watches</a> (4-24 hours)</li>
+<li><em><strong>Duration:</strong></em> Instantaneous</li>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-far">Far (100 m)</a></li>
 <li><em><strong>Cost:</strong></em> 4 <a href="paths-arcane.html#components">components</a> (1 Uncommon, 1 Rare); or 6 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 3 <a href="paths-arcane.html#components">components</a>; or 12 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Shimmer flower pollen</a> [r] and <a href="paths-arcane.html#components">a pinch of salt</a> [c] (Consumed upon casting)</li>
@@ -539,7 +538,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-close">Close (3 m)</a></li>
 <li><em><strong>Cost:</strong></em> 4 <a href="paths-arcane.html#components">components</a> (1 Uncommon, 1 Rare); or 6 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 3 <a href="paths-arcane.html#components">components</a>; or 12 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Dragon or Demon blood</a> [r] and <a href="paths-arcane.html#components">Fae dust</a> [u] (Consumed upon casting)</li>
-<li><em><strong>Damage/Effect:</strong></em> You imbue ONE non-magical item per casting within range with a magical property, choosing one for each: a weapon deals +1d6 damage; armour gains +2 <a href="Equipment.html#armour">Armour rating</a>; a tool grants <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Advantage</a> on its associated skill; a light source sheds magical light that cannot be extinguished. Each enchantment lasts the full duration wherever the item goes. The items glow faintly (visible to <a href="#cantrip-detect-magic">Detect Magic</a>).</li>
+<li><em><strong>Damage/Effect:</strong></em> You imbue one non-magical item within range with a magical property, choosing one: a weapon deals +2 damage; armour gains +1 <a href="Equipment.html#armour">Armour rating</a>; a tool grants <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a> on its associated skill; a light source sheds magical light that cannot be extinguished. The enchantment lasts the full duration wherever the item goes. An item can hold only one Enchant Item at a time. The item glows faintly (visible to <a href="#cantrip-detect-magic">Detect Magic</a>).</li>
 </ul>
 <h3 id="spell-enervate-drain-stat">Enervate (Drain) Stat</h3>
 <ul>
@@ -557,7 +556,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> Unlimited: any place you have stood, or the place an object in your hand came from</li>
 <li><em><strong>Cost:</strong></em> 4 <a href="paths-arcane.html#components">components</a> (1 Uncommon, 1 Rare); or 6 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 3 <a href="paths-arcane.html#components">components</a>; or 12 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Blight Owl Feather</a> (consumed); the object, if used, is not</li>
-<li><em><strong>Damage/Effect:</strong></em> You project your senses to the chosen place, however far away. You see and hear as if you were there, and can move your viewpoint up to <a href="DistanceMovementTime.html#range-near">Near (25 m)</a> each round. You may also speak through it as a faint whisper heard by everyone within <a href="DistanceMovementTime.html#range-close">Close (3 m)</a>. You cannot otherwise interact with the place or be perceived by mundane senses. Creatures with Magic Resistance may sense your presence (<a href="Bleak-Forest-Core.html#saves">Spiritus save</a> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a>). While scrying, your body is unaware of its surroundings (<a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Extreme Disadvantage</a> on all checks). The effect ends immediately if your body takes damage.</li>
+<li><em><strong>Damage/Effect:</strong></em> You project your senses to the chosen place, however far away. You see and hear as if you were there, and can move your viewpoint up to <a href="DistanceMovementTime.html#range-far">Far (100 m)</a> each round, anywhere within <a href="DistanceMovementTime.html#range-span">Span (500 m)</a> of the chosen place. You may also speak through it as a faint whisper heard by everyone within <a href="DistanceMovementTime.html#range-close">Close (3 m)</a>. Your viewpoint sees through mundane and magical darkness. You cannot otherwise interact with the place or be perceived by mundane senses. Creatures with Magic Resistance may sense your presence only on a <a href="Bleak-Forest-Core.html#saves">Spiritus save</a> (<a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a>). While scrying, your body is unaware of its surroundings (<a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Extreme Disadvantage</a> on all checks). The effect ends immediately if your body takes damage.</li>
 </ul>
 <h3 id="spell-fear">Fear</h3>
 <ul>
@@ -638,7 +637,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-far">Far (100 m)</a></li>
 <li><em><strong>Cost:</strong></em> 4 <a href="paths-arcane.html#components">components</a> (1 Uncommon, 1 Rare); or 6 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 3 <a href="paths-arcane.html#components">components</a>; or 12 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Fire Salts</a> and <a href="paths-arcane.html#components">sulphur</a> (consumed)</li>
-<li><em><strong>Damage/Effect:</strong></em> A roaring inferno erupts in a 10-metre radius. All creatures inside take 3d6 fire damage per round (<a href="Bleak-Forest-Core.html#saves">Corpus save</a> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a> for half). Flammable objects ignite instantly. Even creatures within <a href="DistanceMovementTime.html#range-near">Near range</a> of the edge take 1d6 fire damage per round. The inferno cannot be moved once conjured.</li>
+<li><em><strong>Damage/Effect:</strong></em> A roaring inferno erupts in a 10-metre radius. All creatures inside take 3d6 fire damage (<a href="Bleak-Forest-Core.html#saves">Corpus save</a> <a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a> for half). For the rest of the duration the area keeps burning: any creature that starts its round inside or enters it takes 1d6 fire damage (Corpus save <a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a> for half). Flammable objects ignite instantly. The inferno cannot be moved once conjured.</li>
 </ul>
 <h3 id="spell-invisibility">Invisibility</h3>
 <ul>
@@ -663,7 +662,7 @@ it.</strong></p>
 <li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a></li>
 <li><em><strong>Duration:</strong></em> Instantaneous (one Jump)</li>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a></li>
-<li><em><strong>Cost:</strong></em> 8 3 <a href="paths-arcane.html#components">components</a> (1 Uncommon); or 4 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 2 <a href="paths-arcane.html#components">components</a>; or 8 <a href="attributes-might.html#vitality">Vitality</a></li>
+<li><em><strong>Cost:</strong></em> 3 <a href="paths-arcane.html#components">components</a> (1 Uncommon); or 4 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 2 <a href="paths-arcane.html#components">components</a>; or 8 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">A grasshopper leg</a> or <a href="paths-arcane.html#components">dried frog tendon</a> (consumed)</li>
 <li><em><strong>Damage/Effect:</strong></em> You can teleport to another adjacent tactical hex on the battle map up to 100 meters away from the centre of your current hex.</li>
 </ul>
@@ -719,7 +718,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-near">Near (25 m)</a></li>
 <li><em><strong>Cost:</strong></em> 4 <a href="paths-arcane.html#components">components</a> (1 Uncommon, 1 Rare); or 6 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 3 <a href="paths-arcane.html#components">components</a>; or 12 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Mandrake Root</a> [u], <a href="paths-arcane.html#components">Shimmer flower pollen</a> [r] and the hair, feather or scale of the chosen animal [c] (all consumed)</li>
-<li><em><strong>Damage/Effect:</strong></em> One creature within range becomes a harmless Small animal of your choice, such as a toad, rat, hare, crow or cat, unless it succeeds on a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (<a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a>). A willing target needs no save. The target keeps its mind and memories but has only the animal’s body: it cannot speak, cast spells, use psionic powers or wield weapons, and it uses the animal’s Vitality, movement and attacks (see <a href="creature-compendium.html">Creature Compendium</a>). If the animal form drops to 0 Vitality, the target returns to its own form with its own Vitality unchanged. Creatures of <a href="attributes-might.html#might">Might</a> 5+ make the save with <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a> and may repeat it at the end of each Watch.</li>
+<li><em><strong>Damage/Effect:</strong></em> One creature within range becomes a harmless Small animal of your choice, such as a toad, rat, hare, crow or cat, unless it succeeds on a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (<a href="Bleak-Forest-Core.html#bam-challenging">Challenging 19</a>). A willing target needs no save. The target keeps its mind and memories but has only the animal’s body: it cannot speak, cast spells, use psionic powers or wield weapons, and it uses the animal’s Vitality, movement and attacks (see <a href="creature-compendium.html">Creature Compendium</a>). If the animal form drops to 0 Vitality, the target returns to its own form with its own Vitality unchanged. At the end of each of its rounds the target may repeat the save, returning to its own form on a success. Creatures of <a href="attributes-might.html#might">Might</a> 5+ make the saves with <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Advantage</a>.</li>
 </ul>
 <h3 id="spell-remote-viewing">Remote Viewing</h3>
 <ul>
@@ -814,7 +813,7 @@ it.</strong></p>
 <h3 id="spell-summon-mist">Summon Mist</h3>
 <ul>
 <li><em><strong>BAM!:</strong></em> <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a></li>
-<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-watch">watches</a></li>
+<li><em><strong>Duration:</strong></em> 1d6 <a href="DistanceMovementTime.html#time-tick">Ticks</a></li>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-far">Far (100 m)</a></li>
 <li><em><strong>Cost:</strong></em> 2 <a href="paths-arcane.html#components">components</a>; or 2 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 1 <a href="paths-arcane.html#components">component</a>; or 4 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Spring water</a> and <a href="paths-arcane.html#components">ground chalk</a> (consumed)</li>
@@ -827,7 +826,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-self">Self</a> or Touch</li>
 <li><em><strong>Cost:</strong></em> 2 <a href="paths-arcane.html#components">components</a>; or 2 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 1 <a href="paths-arcane.html#components">component</a>; or 4 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Moss</a> and <a href="paths-arcane.html#components">spring water</a> (consumed)</li>
-<li><em><strong>Damage/Effect:</strong></em> Conjure a nourishing meal and clean water for up to 4 people. Each person fed counts the next <a href="DistanceMovementTime.html#time-watch">Watch</a> as rested for hunger and thirst purposes — they do not need to consume rations. Food and water vanish if not consumed within 1 hour. Does not cure existing starvation conditions but prevents new ones for the next Watch per casting.</li>
+<li><em><strong>Damage/Effect:</strong></em> Conjure a meal and clean water for one person, who counts as having eaten and drunk for the day. Food and water vanish if not consumed within 1 hour. It is thin fare: a creature that has lived on Sustenance alone for 3 days in a row gains 1 <a href="conditions-death.html#fatigue-cond">Fatigue</a> marker on each further day until it eats real food. Does not cure existing starvation conditions.</li>
 </ul>
 <h3 id="spell-tree-step">Tree Step</h3>
 <ul>
@@ -845,7 +844,7 @@ it.</strong></p>
 <li><em><strong>Range:</strong></em> <a href="DistanceMovementTime.html#range-close">Close (3 m)</a></li>
 <li><em><strong>Cost:</strong></em> 2 <a href="paths-arcane.html#components">components</a>; or 2 <a href="paths-arcane.html#components-vs-vitality-as-a-resource">Vitality</a> and 1 <a href="paths-arcane.html#components">component</a>; or 4 <a href="attributes-might.html#vitality">Vitality</a></li>
 <li><em><strong>Spell Component:</strong></em> <a href="paths-arcane.html#components">Spider venom</a> and <a href="paths-arcane.html#components">a drop of Life's Blood</a> (consumed)</li>
-<li><em><strong>Damage/Effect:</strong></em> Make a melee attack roll vs. the target's <a href="Bleak-Forest-Core.html#saves">Corpus save</a>. On a success, the target loses 1d6+2 Vitality and you gain half that amount (rounded down) as Vitality, up to your maximum. This affects undead normally (damage but no Vitality gain). Constructs, elementals, and creatures without life force are immune.</li>
+<li><em><strong>Damage/Effect:</strong></em> Make a melee attack roll vs. the target's <a href="Bleak-Forest-Core.html#saves">Corpus save</a>. On a success, the target loses 1d6 Vitality and you gain half that amount (rounded down) as Vitality, up to your maximum. This affects undead normally (damage but no Vitality gain). Constructs, elementals, and creatures without life force are immune.</li>
 </ul>
 <h3 id="spell-whispering-wind">Whispering Wind</h3>
 <ul>

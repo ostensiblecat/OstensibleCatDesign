@@ -166,7 +166,7 @@ costs are higher than those of equivalent Arcana spells:</p>
 <p>On a failed casting check, no Vitality is paid but the <a href="action&amp;encounters.html#actions-and-diminishing-returns">Magical
 Misfire table</a> is consulted as normal. If the caster is reduced to 0
 Vitality mid-casting (from paying the cost), the power still resolves
-but a <a href="conditions-death.html#damage-1">Critical Damage</a> Check is required immediately after.</p>
+but a <a href="conditions-death.html#damage-1">Critical Damage</a> Check is required immediately after. Paying more than a quarter of your maximum Vitality for one power risks <a href="paths-arcane.html#arcane-burn">Arcane Burn</a>, and a cost you cannot cover needs <a href="paths-arcane.html#extremis">Extremis</a>.</p>
 </section>
 <section id="psionics-focus">
 <h2>Psionics Focus</h2>
@@ -403,9 +403,9 @@ the whole cost once <a href="DistanceMovementTime.html#time-watch">per watch</a>
 <li><strong>Damage/Effect:</strong> You ignite a flammable object
 within range without contact, or channel a focused surge of heat to deal
 1d3 fire damage to one creature within <a href="DistanceMovementTime.html#range-near">Near range</a>. The flame, once
-started, burns naturally without your continued attention. You may
-sustain the channelled heat as a concentration effect, spending 1
-Vitality per additional round to deal 1d3 damage again.</li>
+started, burns naturally without your continued attention. Each round of the
+duration you may use your action to deal 1d3 fire damage again to a creature within range,
+at no further cost; after that you may keep it going at 1 Vitality per extra round.</li>
 </ul>
 <h4 id="psionic-flame-spark">Flame Spark</h4>
 <ul>
@@ -418,7 +418,7 @@ Vitality per additional round to deal 1d3 damage again.</li>
 the whole cost once <a href="DistanceMovementTime.html#time-watch">per watch</a> for one power of this Order. See <a href="focus-objects.html#psionic-focus-objects">Focus Objects</a>.</li>
 <li><strong>Damage/Effect:</strong> You create a sudden burst of
 psionic heat at a single point. Deal 1d6 fire damage to one target
-within <a href="DistanceMovementTime.html#range-near">Near range</a> (25 m) for half). May ignite flammable materials,
+within <a href="DistanceMovementTime.html#range-near">Near range</a> (25 m). May ignite flammable materials,
 light torches, or start fires without a tinderbox. On a critical success
 (<a href="Bleak-Forest-Core.html#checks-and-saves">natural 20</a>), the target catches fire: 1d3 fire damage per round until
 extinguished (action required).</li>
@@ -434,10 +434,10 @@ extinguished (action required).</li>
 the whole cost once <a href="DistanceMovementTime.html#time-watch">per watch</a> for one power of this Order. See <a href="focus-objects.html#psionic-focus-objects">Focus Objects</a>.</li>
 <li><strong>Damage/Effect:</strong> You cloud one creature’s thoughts
 with psychic static. The target makes an <a href="Bleak-Forest-Core.html#saves">Anima save</a> (Average 13); on a
-failure, they suffer <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a> on all Anima checks and saves
-for the duration. On a success, the target is unaffected but aware
-something tried to enter their mind. Creatures with <a href="attributes-might.html#might">Might</a> 5+ are immune
-to this power.</li>
+failure, they suffer <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a> on all Anima and Spiritus checks and saves,
+including casting rolls, for the duration. On a success, the target is unaffected but aware
+something tried to enter their mind. Creatures with <a href="attributes-might.html#might">Might</a> 5+ make the save
+with Moderate Advantage.</li>
 </ul>
 <h4 id="psionic-mind-blast">Mind Blast</h4>
 <ul>
@@ -647,8 +647,8 @@ Touch, or ESP for the duration.</li>
 <h4 id="psionic-pyrokinesis">Pyrokinesis</h4>
 <ul>
 <li><em><strong>BAM!:</strong> Difficult (16)</em></li>
-<li><em><strong>Duration:</strong> 1d6 rounds; 2 Vitality per
-additional round sustained</em></li>
+<li><em><strong>Duration:</strong> Instantaneous; may be sustained at 2 Vitality per
+additional round</em></li>
 <li><em><strong>Range:</strong> Far (100 m)</em></li>
 <li><em><strong>Cost:</strong> 8 Vitality</em></li>
 <li>A <a href="#psionic-focus-object">Psionic Focus Object</a> reduces this
@@ -657,7 +657,7 @@ the whole cost once <a href="DistanceMovementTime.html#time-watch">per watch</a>
 <li><strong>Damage/Effect:</strong> You seize control of existing
 fire, or generate a focused fire effect from raw psionic heat. Deal 2d6
 fire damage to one target or a 3-metre radius area (<a href="Bleak-Forest-Core.html#saves">Corpus save</a>
-<a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a> for half). Alternatively, shape and redirect any existing
+<a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a> for half). Each round you sustain it (2 Vitality, using your action), you deal the damage again. Alternatively, shape and redirect any existing
 fire source within <a href="DistanceMovementTime.html#range-far">Far range</a> — bending its spread, smothering it, or
 hurling a gout of it at a target. Rain or heavy wind imposes <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major
 Disadvantage</a> on this power.</li>
@@ -690,7 +690,7 @@ concentration</em></li>
 <a href="attributes-might.html#vitality">Vitality</a> cost by 1 per <a href="#psionics-focus">Focus rank</a>. At Adept rank, it may instead pay
 the whole cost once <a href="DistanceMovementTime.html#time-watch">per watch</a> for one power of this Order. See <a href="focus-objects.html#psionic-focus-objects">Focus Objects</a>.</li>
 <li><strong>Damage/Effect:</strong> You lift, move, and manipulate
-objects up to 50 kg with your mind. Objects can be hurled as weapons
+objects up to 50 kg with your mind. Once per casting you may hurl an object as a weapon; each further throw costs 2 Vitality
 (2d6 bludgeoning; <a href="Bleak-Forest-Core.html#saves">Corpus save</a> <a href="Bleak-Forest-Core.html#bam-difficult">Difficult 16</a> or knocked prone). Fine
 manipulation is possible — picking locks, tying knots, opening latches,
 operating mechanisms. Sustained use requires concentration; you may not
@@ -787,9 +787,8 @@ Average (13) per round to recover purposeful action</em></li>
 <a href="attributes-might.html#vitality">Vitality</a> cost by 1 per <a href="#psionics-focus">Focus rank</a>. At Adept rank, it may instead pay
 the whole cost once <a href="DistanceMovementTime.html#time-watch">per watch</a> for one power of this Order. See <a href="focus-objects.html#psionic-focus-objects">Focus Objects</a>.</li>
 <li><strong>Damage/Effect:</strong> You fracture a creature’s sense
-of self. The target makes an <a href="Bleak-Forest-Core.html#saves">Anima save</a> (Challenging 19); on a failure
-it is Bewildered for 1 Watch (it cannot tell friend from foe and moves
-at random) and gains the Dizzied condition. On a <a href="Bleak-Forest-Core.html#checks-and-saves">natural 1</a> on the save,
+of self. The target makes an <a href="Bleak-Forest-Core.html#saves">Anima save</a> (Challenging 19); on a failure,
+for 1 Watch it cannot tell friend from foe and moves at random, and it gains the Dizzied condition. On a <a href="Bleak-Forest-Core.html#checks-and-saves">natural 1</a> on the save,
 it is Concussed instead, and it can take no purposeful action until it
 succeeds on a Spiritus save (Average 13) at the start of one of its
 rounds. This power cannot be used against a creature protected by
@@ -827,7 +826,7 @@ power’s cost; do not pay both)</em></li>
 the whole cost once <a href="DistanceMovementTime.html#time-watch">per watch</a> for one power of this Order. See <a href="focus-objects.html#psionic-focus-objects">Focus Objects</a>.</li>
 <li><strong>Damage/Effect:</strong> You extend any single 1st or 2nd
 Order psionic power with a mental target (Anima or Spiritus resistance)
-to affect multiple creatures simultaneously. Roll the power’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> once;
+to affect multiple creatures simultaneously. Make one casting roll against Mass Mind’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> (Challenging 19), not the extended power’s;
 each target within <a href="DistanceMovementTime.html#range-near">Near range</a> resists separately. You may affect up to
 your <a href="attributes-might.html#spiritus-spirit">Spiritus modifier</a> in creatures (minimum 2). Physical-effect powers
 (Telekinesis, Pyrokinesis, Flame Spark, Telekinetic Push, Sear) cannot
@@ -858,7 +857,7 @@ Spiritus save (Formidable 22). Cannot be used in active combat.</li>
 <h4 id="psionic-psychic-fortress">Psychic Fortress</h4>
 <ul>
 <li><em><strong>BAM!:</strong> Challenging (19)</em></li>
-<li><em><strong>Duration:</strong> 6 watches (24 hours)</em></li>
+<li><em><strong>Duration:</strong> 2 watches (8 hours)</em></li>
 <li><em><strong>Range:</strong> Self</em></li>
 <li><em><strong>Cost:</strong> 12 Vitality</em></li>
 <li>A <a href="#psionic-focus-object">Psionic Focus Object</a> reduces this
@@ -898,7 +897,7 @@ area.</li>
 <li><em><strong>BAM!:</strong> Challenging (19)</em></li>
 <li><em><strong>Duration:</strong> 1 watch (4 hours)</em></li>
 <li><em><strong>Range:</strong> Self (perception extends to Far
-range, 50 metres)</em></li>
+range, 100 metres)</em></li>
 <li><em><strong>Cost:</strong> 12 Vitality</em></li>
 <li>A <a href="#psionic-focus-object">Psionic Focus Object</a> reduces this
 <a href="attributes-might.html#vitality">Vitality</a> cost by 1 per <a href="#psionics-focus">Focus rank</a>. At Adept rank, it may instead pay

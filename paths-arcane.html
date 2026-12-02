@@ -28,6 +28,7 @@
         <ul>
             <li><a href="#introduction">The Arcane Framework</a></li>
             <li><a href="#known-workings">Known Workings</a></li>
+            <li><a href="#arcane-burn-and-extremis">Arcane Burn &amp; Extremis</a></li>
             <li><a href="#standard-spells">Spells &amp; Imbued Items</a></li>
             <li><a href="#components">Components</a></li>
         </ul>
@@ -121,7 +122,7 @@
 <h2>Created by Johnathan L Bingham</h2>
 </div>
 <img alt="Necromancer" class="coming-soon" src="images/Haruspisy spell.png"/>
-<section aria-labelledby="arcane-index-title" class="reference-index" id="arcane-index"><h2 id="arcane-index-title">Paths Arcane Index</h2><div class="reference-index-grid"><div class="reference-index-group"><h3><a href="#introduction">General Arcane Rules</a></h3><ul><li><a href="#introduction">Arcane Framework</a></li><li><a href="#known-workings">Known Workings</a></li><li><a href="#components-vs-vitality-as-a-resource">Components vs. Vitality</a></li><li><a href="#standard-spells">Standard Spells &amp; Imbued Items</a></li><li><a href="#components">Components</a></li><li><a href="focus-objects.html">Focus Objects</a></li></ul></div>
+<section aria-labelledby="arcane-index-title" class="reference-index" id="arcane-index"><h2 id="arcane-index-title">Paths Arcane Index</h2><div class="reference-index-grid"><div class="reference-index-group"><h3><a href="#introduction">General Arcane Rules</a></h3><ul><li><a href="#introduction">Arcane Framework</a></li><li><a href="#known-workings">Known Workings</a></li><li><a href="#components-vs-vitality-as-a-resource">Components vs. Vitality</a></li><li><a href="#arcane-burn-and-extremis">Arcane Burn and Extremis</a></li><li><a href="#standard-spells">Standard Spells &amp; Imbued Items</a></li><li><a href="#components">Components</a></li><li><a href="focus-objects.html">Focus Objects</a></li></ul></div>
 
 <div class="reference-index-group"><h3><a href="alchemy.html#alchemy">Alchemy</a></h3><ul><li><a href="alchemy.html#alchemy-acid-burn">Acid Burn</a></li><li><a href="alchemy.html#alchemy-alchemists-fire">Alchemist’s Fire</a></li><li><a href="alchemy.html#alchemy-distillation-of-shadows">Distillation of Shadows</a></li><li><a href="alchemy.html#alchemy-draught-of-fortitude">Draught of Fortitude</a></li><li><a href="alchemy.html#alchemy-elixir-of-arcane-sight">Elixir of Arcane Sight</a></li><li><a href="alchemy.html#alchemy-elixir-of-elements">Elixir of Elements</a></li><li><a href="alchemy.html#alchemy-night-eyes-potion">Night Eyes Potion</a></li><li><a href="alchemy.html#alchemy-vigour-draught">Vigour Draught</a></li><li><a href="alchemy.html#alchemy-restorative-balm">Restorative Balm</a></li><li><a href="alchemy.html#alchemy-oil-of-enervation">Oil of Enervation</a></li><li><a href="alchemy.html#alchemy-potion-of-invigoration">Potion of Invigoration</a></li><li><a href="alchemy.html#alchemy-oil-of-petrification">Oil of Petrification</a></li><li><a href="alchemy.html#alchemy-philosophers-tincture">Philosopher’s Tincture</a></li><li><a href="alchemy.html#alchemy-quickening-salve">Quickening Salve</a></li><li><a href="alchemy.html#alchemy-oil-of-armoured-skin">Oil of Armoured Skin</a></li><li><a href="alchemy.html#alchemy-major-transformation-elixir">Major Transformation Elixir</a></li><li><a href="alchemy.html#alchemy-minor-transformation-elixir">Minor Transformation Elixir</a></li><li><a href="alchemy.html#alchemy-transmutation-potion">Transmutation Potion</a></li><li><a href="alchemy.html#alchemy-veiled-eyes-potion">Veiled Eyes Potion</a></li></ul></div>
 
@@ -238,7 +239,7 @@ sections.</li>
 </table></div>
 <p>Choose them, or roll on the Focus’s 1st Order table where it has one, rerolling repeats. The <a href="character-generator.html">Character Generator</a> rolls them for you. When a Focus rank rises, add one more 1st Order working of that Focus.</p>
 <h3 id="no-order-limits">No Order limits: risk and reward</h3>
-<p>No Degree or rank is needed for any Order. If you know a working, you may attempt it. Higher Orders hold themselves back: their BAM! rises from <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a> to <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a> to <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a>, they cost more, the cost is paid even on a failure, and every failure rolls on the Magical Misfire table (Healing only on a natural 1). A 3rd Order spell paid with Vitality alone costs 12 Vitality, a typical starting character’s whole pool.</p>
+<p>No Degree or rank is needed for any Order. If you know a working, you may attempt it. Higher Orders hold themselves back: their BAM! rises from <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a> to <a href="Bleak-Forest-Core.html#bam-difficult">Difficult (16)</a> to <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a>, they cost more, the cost is paid even on a failure, and every failure rolls on the Magical Misfire table (Healing only on a natural 1). A 3rd Order spell paid with Vitality alone costs 12 Vitality, a typical starting character’s whole pool. Beyond that lie <a href="#arcane-burn">Arcane Burn</a> and <a href="#extremis">Extremis</a>.</p>
 <p>Chance of success for a starting caster with Spiritus +1 and a Skilled (+2) core skill, and for the same character later in play:</p>
 <div class="table-scroll"><table>
 
@@ -315,7 +316,66 @@ success or a failure; Vitality is paid only on a success.</li>
 need speech; a caster who cannot speak cannot cast them (Psionics,
 Healing and triggering an imbued item need none). If paying a Vitality
 cost takes you to 0 Vitality, the working still resolves; then make the
-Critical Damage check at once.</div>
+Critical Damage check at once. You cannot pay more Vitality than you have unless you declare <a href="#extremis">Extremis</a>, and paying more than a quarter of your maximum risks <a href="#arcane-burn">Arcane Burn</a>.</div>
+</section>
+<section id="arcane-burn-and-extremis">
+<h2>Arcane Burn and Extremis</h2>
+<p><a href="attributes-might.html#vitality">Vitality</a> spent on magic returns with rest, but pushing past your limits leaves marks that do not. Two rules cover it: <strong>Arcane Burn</strong> for overreaching, and <strong>Extremis</strong> for casting what you cannot afford.</p>
+<h3 id="arcane-burn">Arcane Burn</h3>
+<p>When the Vitality you pay for a single working is more than a quarter of your maximum Vitality, make a <a href="Bleak-Forest-Core.html#saves">Corpus save</a> (d20 + Corpus modifier) against that working’s <a href="Bleak-Forest-Core.html#core-mechanic">BAM!</a> once it resolves. On a failure, you gain the <a href="conditions-death.html#arcane-burn-cond">Arcane Burn</a> condition.</p>
+<ul>
+<li><strong>Arcane Burn:</strong> <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Moderate Disadvantage</a> on every arcane working (casting rolls, crafting checks for imbued items, and healing checks) until you complete a <a href="rest-and-recovery.html">Full Rest</a>. Healing does not remove it.</li>
+<li><strong>Burning again.</strong> Failing the save while you already have Arcane Burn worsens it to <a href="Bleak-Forest-Core.html#advantage-and-disadvantage">Major Disadvantage</a>, still until a Full Rest. It goes no further.</li>
+<li><strong>What counts.</strong> Count only the Vitality you actually pay: components and a <a href="focus-objects.html">Focus Object</a> both lower it. Count a working’s initial cost only; Vitality spent to sustain it round by round does not count. Vitality paid to craft an imbued item does not trigger the save. A cost paid on a failed casting (Arcana and Conjuration pay either way) still counts.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Maximum Vitality</th>
+<th>8</th>
+<th>12</th>
+<th>16</th>
+<th>20</th>
+<th>24</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column">
+<td><strong>Burn save when you pay</strong></td>
+<td>3+</td>
+<td>4+</td>
+<td>5+</td>
+<td>6+</td>
+<td>7+</td>
+</tr>
+</tbody>
+</table></div>
+<p>EXAMPLE: The Nameless (maximum Vitality 12, Corpus +0) casts Frost Bolt with no components and pays 4 Vitality, more than a quarter of 12. After the bolt resolves they make a Corpus save against <a href="Bleak-Forest-Core.html#bam-average">Average (13)</a>: 9 + 0 = 9, a failure. They gain Arcane Burn, and every arcane working is one step harder until they complete a Full Rest. Had they paid 2 Vitality and an Ice component, there would have been no save.</p>
+<h3 id="extremis">Extremis</h3>
+<p>You can pay a Vitality cost only down to 0. If a cost takes you exactly to 0, the working resolves and you make the <a href="conditions-death.html#reaching-0-vitality">Critical Damage check</a> as usual. If the cost is more than the Vitality you have left, you cannot pay it with Vitality, unless you declare Extremis.</p>
+<p><strong>Extremis</strong> is a last-ditch act. Declare it before the casting roll. Pay all your remaining Vitality, then sacrifice 1 <a href="attributes-might.html#corpus-body">Corpus</a> for each point of the cost still owed. You gain the Corpus <a href="conditions-death.html#conditions">condition</a> that matches the Corpus lost at once, with no Critical Damage check. Your Vitality is then 0, so any further damage goes straight to your attributes.</p>
+<ul>
+<li><strong>Payment.</strong> The sacrifice follows the working’s own payment rule: Arcana and Conjuration pay it even if the casting fails; Psionics pays only on a success.</li>
+<li><strong>Preparation helps.</strong> Components and a Focus Object reduce the cost before the shortfall is worked out.</li>
+<li><strong>Arcane Burn still applies.</strong> Make its Corpus save after the sacrifice, with any penalty your new condition brings.</li>
+<li><strong>Recovery.</strong> Lost Corpus returns at 1 point per Full Rest. At Corpus 0 you die.</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr class="centered-column">
+<th>Vitality left (Corpus 12), casting a 12-Vitality working</th>
+<th>Corpus sacrificed</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="centered-column"><td>10</td><td>2</td><td>Bloodied (Minor)</td></tr>
+<tr class="centered-column"><td>7</td><td>5</td><td>Wounded (Moderate)</td></tr>
+<tr class="centered-column"><td>4</td><td>8</td><td>Maimed (Severe)</td></tr>
+<tr class="centered-column"><td>1</td><td>11</td><td>Extreme, at Corpus 1</td></tr>
+</tbody>
+</table></div>
+<p>EXAMPLE: The Nameless (Corpus 12) has 4 Vitality left when a Lych begins its final rite. They have no components, and Inferno costs 12 Vitality. They declare Extremis: 4 Vitality, then 8 Corpus. Corpus falls to 4, more than half lost, so they are Maimed. The casting roll succeeds and the Lych burns. Then the Arcane Burn save: Corpus against <a href="Bleak-Forest-Core.html#bam-challenging">Challenging (19)</a>, at Major Disadvantage for Maimed. It fails. The rite is broken, and the Nameless will not cast well again for days.</p>
 </section>
 <section id="standard-spells">
 <h2>Standard Spells (Arcana)</h2>
