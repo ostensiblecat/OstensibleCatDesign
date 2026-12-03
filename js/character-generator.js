@@ -106,7 +106,7 @@ const WORKINGS = {
     Arcana:     { what: 'spells',   list: ['Acid Spray', 'Befuddle', 'Camouflage', 'Enervate', 'Fear', 'Fierceness', 'Flame Touch', 'Frost Bolt', 'Identify', 'Light',
                                             'Mend', 'Night Eyes', 'Respite', 'Shield', 'Slow Creature', 'Slow Fall', 'Summon Mist', 'Sustenance', 'Vampiric Touch', 'Whispering Wind'] },
     Alchemy:    { what: 'formulae', list: ['Acid Burn', 'Restorative Balm', 'Oil of Enervation', 'Potion of Invigoration', 'Vigour Draught', 'Minor Transformation Elixir'] },
-    Sigilcraft: { what: 'sigils',   list: ['Glyph of Sensing', 'Mark of Warning', 'Rune of Warding', 'Sigil of Silence', 'Trace Rune', 'Ward of Holding', 'Ward of Protection', 'Ward of Stone'] },
+    Sigilcraft: { what: 'sigils',   list: ['Brand of Tracing', 'Glyph of Sensing', 'Glyph of Warning', 'Rune of Warding', 'Sigil of Silence', 'Ward of Holding', 'Ward of Protection', 'Ward of Stone'] },
     Psionics:   { what: 'powers',   list: ['Ember Will', 'Flame Spark', 'Mental Fog', 'Mind Blast', 'Mind Touch', 'Pain Touch', 'Psychic Shield', 'Sense Presence', 'Telekinetic Push', 'Thought Brand'] },
     Healing:    { what: 'mendings', list: ['Bind Wound', 'Calm the Flesh', 'Soothe', 'Staunch', 'Poultice'] }
 };
